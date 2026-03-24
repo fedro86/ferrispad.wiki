@@ -1,0 +1,38 @@
+# Themes and Appearance
+
+## Dark and Light Mode
+
+FerrisPad supports three theme modes (configurable in `File > Settings`):
+
+- **Light** — bright interface
+- **Dark** — dark interface
+- **System Default** — follows your OS setting (GNOME/GTK on Linux, Registry on Windows, AppleInterfaceStyle on macOS)
+
+## Syntax Themes
+
+FerrisPad includes 7 syntax highlighting themes:
+
+| Theme | Style |
+|-------|-------|
+| Base16 Ocean Dark | Dark blue tones (default dark) |
+| Base16 Ocean Light | Light blue tones (default light) |
+| Base16 Eighties Dark | Warm retro dark palette |
+| Base16 Mocha Dark | Brown/coffee dark tones |
+| Solarized Dark | Ethan Schoonover's dark palette |
+| Solarized Light | Ethan Schoonover's light palette |
+| Inspired GitHub | GitHub-style light theme |
+
+You can choose **independent themes for light and dark modes** — switching mode also switches the syntax theme.
+
+## Fonts
+
+Three monospace font options:
+- Screen Bold
+- Courier (default)
+- Helvetica Mono
+
+Font size is configurable (default: 16pt).
+
+## Line Numbers and Word Wrap
+
+Both are toggleable via `View` menu or `File > Settings`. Line numbers have an auto-sizing gutter that adjusts to the document length.
