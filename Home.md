@@ -14,6 +14,7 @@ Welcome to the FerrisPad wiki — the official documentation for users and plugi
 - [[Themes and Appearance]] — Dark/light mode, syntax themes, fonts
 - [[Markdown Preview]] — Live preview in browser
 - [[Large Files]] — Thresholds, viewing options, and performance
+- [[MCP Server]] — Model Context Protocol integration for AI tools
 
 ## Plugins
 
