@@ -14,17 +14,14 @@ Welcome to the FerrisPad wiki — the official documentation for users and plugi
 - [[Themes and Appearance]] — Dark/light mode, syntax themes, fonts
 - [[Keyboard Shortcuts]] — Full shortcut list and customization
 - [[Markdown Preview]] — Live preview in browser
-- [[Large Files]] — Thresholds, tail mode, and performance
+- [[Large Files]] — Thresholds, viewing options, and performance
 
 ## Plugin Guide
 
-- [[Plugin Introduction]] — What the plugin system is and how to install plugins
-- [[Official Plugins]] — Documentation for the 5 built-in plugins
+- [[Plugin Introduction]] — Plugin system overview, trust tiers, installing, and security
 - [[Community Plugins]] — Finding and installing community plugins
 
-## Plugin Development
-
-For plugin authors, the full API reference and development guide lives in the [ferrispad-plugins wiki](https://github.com/fedro86/ferrispad-plugins/wiki).
+For plugin documentation (API reference, each plugin's features and settings), see the [ferrispad-plugins wiki](https://github.com/fedro86/ferrispad-plugins/wiki).
 
 ## More
 

@@ -12,6 +12,18 @@ FerrisPad has a built-in plugin system powered by Lua 5.4, statically linked int
 - Show diagnostics (errors, warnings) with line annotations
 - Access git status and compute diffs
 
+## Official vs Community vs Manual Plugins
+
+**Official plugins** are developed and maintained by the FerrisPad team. They follow the [Philosophy](https://github.com/fedro86/ferrispad/blob/master/PHILOSOPHY.md) to the letter — 0% CPU idle, purely event-driven, no background processes. They are cryptographically signed with ed25519 and verified on install.
+
+**Community plugins** are developed by anyone. We're all adults in the room — community authors are free to build plugins that don't fully comply with the Philosophy. However, every community plugin goes through a **mandatory security review** before being listed in the registry. This is non-negotiable. Community plugins are verified with SHA-256 checksums and undergo static source analysis to detect suspicious patterns (dynamic code execution, FFI access, global table manipulation). If a community plugin is found to represent a security threat to FerrisPad or its users, it is removed from the registry. Removed plugins can still be installed manually via their GitHub URL.
+
+**Manual plugins** are not listed in any registry. You can install them directly from the Plugin Manager by pasting a GitHub repository URL — FerrisPad downloads and installs the plugin automatically. You can also copy files manually into `~/.config/ferrispad/plugins/`. No checksum or signature verification is performed — you take full responsibility.
+
+All three categories run inside the same sandbox with the same security restrictions (filesystem, commands, resource limits).
+
+For detailed documentation on each plugin and the full plugin list, see the [ferrispad-plugins wiki](https://github.com/fedro86/ferrispad-plugins/wiki).
+
 ## Security Model
 
 Plugins run inside a sandbox:
@@ -20,22 +32,21 @@ Plugins run inside a sandbox:
 - **Commands** require explicit user approval before a plugin can run them
 - **No access** to `os`, `io`, `debug`, `require`, or other dangerous Lua globals
 - **Resource limits**: 1M instructions per hook call, 16 MB memory per plugin
-- **Three trust tiers**: Official (cryptographically signed), Community (SHA-256 checksums), Manual (unverified)
+- **Static source analysis** on install — blocks dynamic code execution, FFI, debug library access, global table manipulation, and string metatable poisoning
 
 ## Installing Plugins
 
 ### From the Plugin Manager
 
 1. Open `Plugins > Plugin Manager`
-2. Browse the **Official** or **Community** tab
-3. Click **Install** on the plugin you want
-4. Official plugins are verified with ed25519 signatures; community plugins are verified with SHA-256 checksums
+2. Browse the **Official** or **Community** tab and click **Install**
+3. Or paste a GitHub repository URL in the install field to install any plugin directly
 
-### Manual Installation
+Official plugins are verified with ed25519 signatures. Community plugins are verified with SHA-256 checksums. URL-installed plugins undergo static source analysis but have no registry verification.
 
-1. Download or clone the plugin into `~/.config/ferrispad/plugins/{plugin-name}/`
-2. The plugin must contain at least `init.lua` and `plugin.toml`
-3. Restart FerrisPad or reload plugins via `Plugins > Reload All`
+### Manual File Copy
+
+You can also copy plugin files directly into `~/.config/ferrispad/plugins/{plugin-name}/`. The plugin must contain at least `init.lua` and `plugin.toml`. Restart FerrisPad or go to `Plugins > Reload All`.
 
 ## Enabling and Disabling
 

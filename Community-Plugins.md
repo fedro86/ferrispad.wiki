@@ -18,17 +18,13 @@ ESLint integration for JavaScript and TypeScript files.
 3. Browse or search for the plugin you want
 4. Click **Install**
 
-Community plugins are pinned to specific git tags with SHA-256 checksums to ensure integrity. When you install a community plugin, FerrisPad verifies the checksums of `init.lua` and `plugin.toml` against the registry.
+Community plugins are pinned to specific git tags with SHA-256 checksums to ensure integrity. When you install a community plugin, FerrisPad verifies the checksums of `init.lua` and `plugin.toml` against the registry. Static source analysis is also performed to detect suspicious patterns.
 
-## Trust Model
+## Security Review
 
-Community plugins are **not cryptographically signed** like official plugins. Instead, they rely on:
+Every community plugin undergoes a mandatory security review before being listed. If a plugin is found to represent a security threat, it is removed from the registry. Removed plugins can still be installed manually by pasting their GitHub URL in the Plugin Manager.
 
-- **Pinned git tags** — each version points to an immutable tag in the plugin's repository
-- **SHA-256 checksums** — the registry stores checksums for `init.lua` and `plugin.toml`
-- **Source code review** — the plugin source is publicly available on GitHub
-
-You should review a community plugin's source code before installing if you have concerns.
+See [[Plugin Introduction]] for more details on the trust model.
 
 ## Creating a Community Plugin
 
