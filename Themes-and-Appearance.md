@@ -24,6 +24,14 @@ FerrisPad includes 7 syntax highlighting themes:
 
 You can choose **independent themes for light and dark modes** — switching mode also switches the syntax theme.
 
+## Syntax Highlighting
+
+FerrisPad supports syntax highlighting for over 50 languages out of the box (Rust, Python, JavaScript, TypeScript, Markdown, JSON, YAML, TOML, HTML, CSS, and many more).
+
+- Toggle on/off via `View > Highlighting`
+- Non-blocking: large files are highlighted in 2,000-line chunks so the UI stays responsive
+- Sparse checkpoints every 128 lines for efficient incremental re-highlighting
+
 ## Fonts
 
 Three monospace font options:
