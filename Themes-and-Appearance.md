@@ -44,3 +44,7 @@ Font size is configurable (default: 16pt).
 ## Line Numbers and Word Wrap
 
 Both are toggleable via `View` menu or `File > Settings`. Line numbers have an auto-sizing gutter that adjusts to the document length.
+
+## View Toggle vs Settings
+
+Changes made from the `View` menu (line numbers, word wrap, syntax highlighting) are **temporary** — they apply immediately but are lost when FerrisPad is restarted. To make changes permanent, use `File > Settings` instead.
