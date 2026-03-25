@@ -15,6 +15,7 @@ Welcome to the FerrisPad wiki — the official documentation for users and plugi
 - [[Markdown Preview]] — Live preview in browser
 - [[Large Files]] — Thresholds, viewing options, and performance
 - [[MCP Server]] — Model Context Protocol integration for AI tools
+- [[Updates]] — Update checker, channels, and privacy
 
 ## Plugins
 
