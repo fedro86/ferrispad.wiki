@@ -16,12 +16,11 @@ Welcome to the FerrisPad wiki — the official documentation for users and plugi
 - [[Markdown Preview]] — Live preview in browser
 - [[Large Files]] — Thresholds, viewing options, and performance
 
-## Plugin Guide
+## Plugins
 
 - [[Plugin Introduction]] — Plugin system overview, trust tiers, installing, and security
-- [[Community Plugins]] — Finding and installing community plugins
 
-For plugin documentation (API reference, each plugin's features and settings), see the [ferrispad-plugins wiki](https://github.com/fedro86/ferrispad-plugins/wiki).
+For everything else about plugins (available plugins, API reference, development guide, publishing), see the [ferrispad-plugins wiki](https://github.com/fedro86/ferrispad-plugins/wiki).
 
 ## More
 
