@@ -34,12 +34,7 @@ The MCP server exposes these tools:
 
 ## Plugin Integration
 
-Plugins can interact with the MCP server through the editor API:
-
-- `api:get_mcp_port()` — returns the TCP port number, or nil if the server is not running
-- `api:setup_mcp_config(project_root)` — writes a `.mcp.json` config file to the project root, auto-appends it to `.gitignore`
-
-See the [Plugin Editor API](https://github.com/fedro86/ferrispad-plugins/wiki/Editor-API#mcp-integration) for details.
+Plugins can discover the MCP server port and configure projects for MCP clients automatically. See the [Plugin Editor API](https://github.com/fedro86/ferrispad-plugins/wiki/Editor-API#mcp-integration) for the available methods.
 
 ## Security
 
