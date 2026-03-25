@@ -8,11 +8,10 @@ Welcome to the FerrisPad wiki — the official documentation for users and plugi
 
 ## User Guide
 
+- [[Commands and Shortcuts]] — All shortcuts, find/replace, go to line, customization
 - [[Tabs and Groups]] — Managing files with tabs, colored groups, drag-and-drop
-- [[Find and Replace]] — Search, replace, and Go to Line
 - [[Session Restore]] — Auto-save modes and crash recovery
 - [[Themes and Appearance]] — Dark/light mode, syntax themes, fonts
-- [[Keyboard Shortcuts]] — Full shortcut list and customization
 - [[Markdown Preview]] — Live preview in browser
 - [[Large Files]] — Thresholds, viewing options, and performance
 
