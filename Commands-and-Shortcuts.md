@@ -27,6 +27,9 @@
 | Ctrl+Shift+Tab | Previous tab |
 | Ctrl+Page Down | Next tab (alternative) |
 | Ctrl+Page Up | Previous tab (alternative) |
+| **File Reload** | |
+| Ctrl+R | Reload current file from disk |
+| Ctrl+Shift+R | Reload all open files from disk |
 | **Features** | |
 | Ctrl+M | Markdown preview in browser |
 | Ctrl+Shift+L | Run all plugin checks |

@@ -16,6 +16,16 @@ FerrisPad development is guided by the [[Philosophy]]. Features that violate the
 
 ## Completed
 
+### v0.9.4-rc.1
+- Lazy-loading tree view with on-demand expansion
+- Structured CLI argument parsing (`--help`, `--version`, `--line`, multi-file)
+- Disambiguated tab names for same-named files
+- File reload shortcuts (`Ctrl+R`, `Ctrl+Shift+R`) and focus-based external change detection
+- Relative file path in status bar
+- Graceful deleted file handling
+- Hardened plugin sandbox (`terminal_view` and `_G` restrictions)
+- Preview URL whitelist and Content Security Policy
+
 ### v0.9.3
 - Community plugin support with three-tier trust model (Official, Community, Manual)
 - Community plugin registry with pinned git tags and SHA-256 checksums

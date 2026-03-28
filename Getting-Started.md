@@ -31,6 +31,27 @@ cargo build --release
 
 For Linux build dependencies and detailed instructions, see the [BUILD_GUIDE](https://github.com/fedro86/ferrispad/blob/master/docs/guides/BUILD_GUIDE.md).
 
+## Command-Line Usage
+
+```
+FerrisPad [OPTIONS] [FILE...]
+```
+
+| Option | Description |
+|--------|-------------|
+| `-h`, `--help` | Print help and exit |
+| `-v`, `--version` | Print version and exit |
+| `-l`, `--line <N>` | Go to line N after opening (applies to the last file) |
+| `-n`, `--new` | Open a new empty tab |
+
+**Examples:**
+
+```bash
+FerrisPad file1.txt file2.txt     # Open multiple files as tabs
+FerrisPad --line 42 main.rs       # Open file and jump to line 42
+FerrisPad .                       # Open with current directory as project
+```
+
 ## First Launch
 
 FerrisPad opens instantly with a blank document. Here's a quick orientation:
