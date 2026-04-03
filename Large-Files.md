@@ -19,9 +19,9 @@ When a file exceeds the max editable threshold, FerrisPad shows a dialog with th
 
 | Option | Description |
 |--------|-------------|
-| **View Read-Only** | Browse the entire file without editing. The file is streamed into a read-only viewer with a progress bar. |
-| **Open Tail** | Load the last 10,000 lines of the file in an editable buffer. Useful for log files. |
-| **Open Lines** | Specify a start and end line number to open a specific range of the file in an editable buffer. |
+| **View Read-Only** | Browse the entire file without editing. The file is streamed into a read-only viewer with a progress bar. An **Open (editable)** button lets you open the currently visible page as an editable chunk. |
+| **Open Tail** | Load the last 10,000 lines of the file in an editable buffer. Useful for log files. Edits are saved back to the correct position in the original file. |
+| **Open Lines** | Specify a start and end line number to open a specific range of the file in an editable buffer. Edits are saved back to the correct position in the original file. |
 
 You can also cancel to skip opening the file entirely.
 

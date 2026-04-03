@@ -16,6 +16,14 @@ FerrisPad development is guided by the [[Philosophy]]. Features that violate the
 
 ## Completed
 
+### v0.9.4
+- Windows titlebar theming (caption color from syntax theme, Windows 11+)
+- macOS theme-aware titlebar with custom centered title
+- Consistent dialog theming across all 14 dialogs
+- Read-only viewer "Open (editable)" button
+- Tail/chunk edits saved back to correct position in the original file
+- Dependabot for automated dependency updates
+
 ### v0.9.4-rc.1
 - Lazy-loading tree view with on-demand expansion
 - Structured CLI argument parsing (`--help`, `--version`, `--line`, multi-file)

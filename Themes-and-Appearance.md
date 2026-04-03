@@ -45,6 +45,16 @@ Font size is configurable (default: 16pt).
 
 Both are toggleable via `View` menu or `File > Settings`. Line numbers have an auto-sizing gutter that adjusts to the document length.
 
+## Platform Titlebar Theming
+
+FerrisPad automatically colors the window titlebar to match your active syntax theme:
+
+- **Windows 11+** — Caption color and title text color follow the syntax theme via DWM attributes.
+- **macOS** — Transparent titlebar with a custom centered title label in the theme foreground color.
+- **Linux** — Titlebar appearance depends on your desktop environment/window manager and is not customizable by the application.
+
+All dialogs (Settings, About, Plugin Manager, Update, etc.) also inherit the themed titlebar and icon.
+
 ## View Toggle vs Settings
 
 Changes made from the `View` menu (line numbers, word wrap, syntax highlighting) are **temporary** — they apply immediately but are lost when FerrisPad is restarted. To make changes permanent, use `File > Settings` instead.
