@@ -40,6 +40,7 @@
 
 - Forward search from the current cursor position
 - Case-sensitive toggle
+- **Regex** toggle — interpret the pattern as a regular expression (Rust `regex` syntax). Invalid patterns surface a themed error inline.
 - Wrap around — continues from the beginning when the end is reached
 - Matching text is highlighted and scrolled into view
 
@@ -49,7 +50,7 @@
 
 - **Replace** — replaces the current match and finds the next one
 - **Replace All** — replaces every occurrence (shows count)
-- Same case-sensitive toggle as Find
+- Same case-sensitive and **regex** toggles as Find. In regex mode, replacement strings support capture references (e.g. `$1`, `$name`).
 
 ## Go to Line
 

@@ -34,12 +34,11 @@ FerrisPad supports syntax highlighting for over 50 languages out of the box (Rus
 
 ## Fonts
 
-Three monospace font options:
-- Screen Bold
-- Courier (default)
-- Helvetica Mono
+FerrisPad ships with three built-in monospace presets in the `View > Font` submenu — Screen Bold, Courier (default), Helvetica Mono — and lets you pick **any system font** via `View > Font > Choose Font…`.
 
-Font size is configurable (default: 16pt).
+The Choose Font dialog enumerates installed fonts via fontconfig, marks the currently active size with `← current` in the Font Size submenu, supports keyboard navigation, and uses your active syntax theme for selection colors. On Wayland the catalog is fully populated and the dialog opens reliably (anchoring, selection, and keyboard input were fixed in 0.9.5).
+
+Font size is configurable (default: 16pt) via `View > Font Size` or `File > Settings`.
 
 ## Line Numbers and Word Wrap
 

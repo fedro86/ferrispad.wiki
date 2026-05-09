@@ -27,3 +27,15 @@ Configure in `File > Settings`:
 - Cursor positions
 - Unsaved content (Full mode only)
 - Last open directory
+
+## Named Sessions (Multi-Project)
+
+You can keep separate sessions for different projects and switch between them without losing state.
+
+- Open the **Session Picker** from `File > Sessions…`
+- Pick an existing session, **switch** the current window to it, **open it in a new window**, or **create** a new named session
+- Locked sessions (already in use by another running instance) cannot be opened twice — the picker indicates which sessions are locked
+- Deleting a session removes its persisted tabs, cursor positions, and any unsaved-content scratch files
+- Session names are sanitized to safe filenames automatically
+
+Named sessions live alongside the default session under `~/.local/share/ferrispad/session/` so you can back them up or sync them with a dotfiles repo.

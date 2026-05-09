@@ -54,7 +54,9 @@ FerrisPad .                       # Open with current directory as project
 
 ## First Launch
 
-FerrisPad opens instantly with a blank document. Here's a quick orientation:
+When no tabs are open, FerrisPad shows a **Start Page** with quick actions (new file, open file, recent files) alongside a changelog card so you can see what's new at a glance. The Start Page disappears as soon as you open or create a tab.
+
+Quick orientation:
 
 1. **Open files** with `Ctrl+O` or drag files onto the window
 2. **Create new tabs** with the `+` button in the tab bar or `Ctrl+T`

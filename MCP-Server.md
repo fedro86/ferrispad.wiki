@@ -31,6 +31,9 @@ The MCP server exposes these tools:
 | `open_file` | Open a file in the editor (checks if already open) |
 | `goto_line` | Move cursor to a specific line number |
 | `refresh_tree` | Refresh the file explorer panel |
+| `show_diff` | Open a side-by-side diff between an open buffer and the file on disk so the user can review external edits before accepting them. The diff view auto-scrolls to the first changed line and shows colored markers in the scrollbar gutter. |
+| `preview_edit` | Preview a proposed edit and **block** until the user accepts or rejects it. Lets an external agent (e.g. Claude Code) propose changes interactively. |
+| `reload_file` | Reload a file from disk into its editor buffer (used after an external write). |
 
 ## Plugin Integration
 
