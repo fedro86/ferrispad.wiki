@@ -33,6 +33,10 @@ If a new version is available but you don't want to update yet, you can dismiss 
 
 `Help > Check for Updates` triggers an immediate check regardless of the 24-hour interval.
 
+## Flatpak
+
+When FerrisPad runs as a Flatpak, the built-in update checker is turned off: updates arrive through Flatpak (your software store or `flatpak update`). `Help > Check for Updates` says so instead of checking GitHub.
+
 ## Plugin Updates
 
 Plugin updates are checked separately and independently from editor updates. The Plugin Manager shows available updates in the Installed tab.

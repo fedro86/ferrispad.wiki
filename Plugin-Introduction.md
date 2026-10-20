@@ -28,11 +28,12 @@ For detailed documentation on each plugin and the full plugin list, see the [fer
 
 Plugins run inside a sandbox:
 
-- **Filesystem access** is restricted to the project root directory
-- **Commands** require explicit user approval before a plugin can run them
+- **Filesystem access** is restricted to the project root directory; plugins cannot create or write files outside it
+- **Commands** require explicit user approval before a plugin can run them, and an approved command cannot be turned into a different one through its arguments or working directory
+- **Isolation**: each plugin runs in its own Lua environment, so one plugin cannot read another plugin's globals or change the `string`, `table` and `math` libraries other plugins use
 - **No access** to `os`, `io`, `debug`, `require`, or other dangerous Lua globals
-- **Resource limits**: 1M instructions per hook call, 16 MB memory per plugin
-- **Static source analysis** on install — blocks dynamic code execution, FFI, debug library access, global table manipulation, and string metatable poisoning
+- **Resource limits**: 1M Lua instructions per hook call, a 16 MB Lua memory budget, and a 30-second time limit per hook, so a stuck plugin cannot freeze the editor
+- **Static source analysis** on install — an advisory scan that warns about risky patterns (dynamic code execution, FFI, debug library access, global table manipulation); the sandbox above is what enforces safety
 
 ## Installing Plugins
 

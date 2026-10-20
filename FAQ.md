@@ -20,7 +20,7 @@ A: FLTK is fast, lightweight, and compiles into the binary. No runtime dependenc
 A: Not currently. FerrisPad focuses on reliability and simplicity over advanced editing features.
 
 **Q: Does FerrisPad support regex in Find/Replace?**
-A: Not yet. Find/Replace currently supports literal string matching with case sensitivity toggle.
+A: Yes. Tick **Use regex** in Find or Find & Replace. Replacements support capture references (`$1`, `${name}`). Case-insensitive regex search folds ASCII letters only. See [[Commands and Shortcuts]].
 
 **Q: How does FerrisPad handle very large files?**
 A: Files over 50 MB show a warning, files over 150 MB open read-only, and files over ~1.8 GB use tail mode. Syntax highlighting uses chunked processing so the UI stays responsive. See [[Large Files]] for details.

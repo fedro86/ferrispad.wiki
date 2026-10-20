@@ -10,11 +10,32 @@ FerrisPad development is guided by the [[Philosophy]]. Features that violate the
 - Plugin development documentation ("The Book")
 
 ### Code Quality
-- CI/CD: cargo audit, cargo deny, Dependabot, CodeQL
-- Pre-commit hooks
+- cargo audit / cargo deny and CodeQL in CI
 - Dead code cleanup
 
 ## Completed
+
+### v0.9.7
+- Escape in the editor no longer hides or closes the main window
+
+### v0.9.6
+- Security audit fixes: plugin sandbox (isolated per-plugin Lua environments, file and command restrictions, instruction/memory/time limits), terminal memory-safety and escape-sequence hardening, plugin registry path sanitising and download size caps
+- TLS stack upgrade (`ureq` 3.4 with `rustls` 0.23 on `ring`), HTTPS-only redirects
+- Ctrl+letter shortcuts follow the typed letter with mismatched keyboard layouts
+- Cancel button for large-file loading
+- Live theme preview in Settings; themed popups and fallback file chooser
+- Regex find fixes (`^`/`$`/`\b` anchors, empty matches, Find Next/Prev switching); ASCII-only regex case folding
+- Opening a missing path from the command line creates the file on first save
+- Flatpak support: the in-app updater turns itself off inside a Flatpak
+- CI quality gates (fmt, clippy, tests) on pushes to master and on every pull request; pre-commit hooks; Dependabot
+
+### v0.9.5
+- Font picker for any installed system font
+- Regex search and replace
+- Start page with quick actions and a changelog card
+- Named sessions with a Session Picker
+- MCP diff tools (`show_diff`, `preview_edit`, `reload_file`) for reviewing agent edits
+- Improved terminal input and clipboard paste
 
 ### v0.9.4
 - Windows titlebar theming (caption color from syntax theme, Windows 11+)

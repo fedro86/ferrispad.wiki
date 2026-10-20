@@ -6,17 +6,24 @@
 
 Visit [www.ferrispad.com](https://www.ferrispad.com) to download ready-to-use binaries:
 
-- **Linux** — `.deb` package (Ubuntu/Debian)
+- **Linux** — `.deb` package (Ubuntu/Debian) or a standalone x86_64 binary
 - **macOS** — Universal `.dmg` (Intel + Apple Silicon)
 - **Windows** — Portable `.zip` archive
 
-### Quick Install (Linux/Ubuntu)
+All builds are on the [GitHub releases page](https://github.com/fedro86/ferrispad/releases/latest). Release file names carry the version (for example `FerrisPad-v0.9.7-ubuntu-amd64.deb`).
+
+### Quick Install (Ubuntu/Debian)
 
 ```bash
-wget https://github.com/fedro86/ferrispad/releases/latest/download/FerrisPad-ubuntu-amd64.deb
-sudo dpkg -i FerrisPad-ubuntu-amd64.deb
+VER=$(curl -s https://api.github.com/repos/fedro86/ferrispad/releases/latest | grep -oP '"tag_name": "\K[^"]+')
+wget "https://github.com/fedro86/ferrispad/releases/download/$VER/FerrisPad-v$VER-ubuntu-amd64.deb"
+sudo apt install "./FerrisPad-v$VER-ubuntu-amd64.deb"
 FerrisPad
 ```
+
+### Standalone Binary (any Linux)
+
+Download `FerrisPad-v<version>-linux-amd64` from the releases page, make it executable (`chmod +x`) and run it. It needs the usual desktop libraries (X11 or Wayland, Pango, Cairo), which every desktop distribution ships.
 
 ### Build from Source
 
@@ -50,6 +57,7 @@ FerrisPad [OPTIONS] [FILE...]
 FerrisPad file1.txt file2.txt     # Open multiple files as tabs
 FerrisPad --line 42 main.rs       # Open file and jump to line 42
 FerrisPad .                       # Open with current directory as project
+FerrisPad notes.txt               # A file that doesn't exist yet opens as an empty tab; it is created on first save
 ```
 
 ## First Launch

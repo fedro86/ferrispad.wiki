@@ -8,6 +8,8 @@ FerrisPad supports three theme modes (configurable in `File > Settings`):
 - **Dark** — dark interface
 - **System Default** — follows your OS setting (GNOME/GTK on Linux, Registry on Windows, AppleInterfaceStyle on macOS)
 
+Changing the theme or dark mode in `File > Settings` previews the new colors on the whole window (tab bar, status bar, terminal, split view, tree, diagnostics) right away; **Cancel** restores the previous look. Every dialog and popup (unsaved changes, errors, rename prompts, the fallback file chooser) follows the active theme.
+
 ## Syntax Themes
 
 FerrisPad includes 7 syntax highlighting themes:

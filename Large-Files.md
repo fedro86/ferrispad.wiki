@@ -28,7 +28,7 @@ You can also cancel to skip opening the file entirely.
 ## Performance Features
 
 - **Streamed loading** — large files are loaded in 1 MB chunks with a progress bar, keeping memory usage at ~1x file size instead of ~2x
-- **Cancellable** — close the progress dialog to cancel loading at any time
+- **Cancellable** — press **Cancel** in the "Loading File" progress dialog to stop loading at any time
 - **Chunked syntax highlighting** — large files are highlighted in 2,000-line chunks via the FLTK event loop, keeping the UI responsive
 - **Sparse checkpoints** — highlighting state is stored every 128 lines (not per-line), reducing memory usage
 - **Non-blocking** — highlighting never freezes the editor; it yields between chunks
