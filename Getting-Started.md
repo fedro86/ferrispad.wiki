@@ -6,7 +6,7 @@
 
 Visit [www.ferrispad.com](https://www.ferrispad.com) to download ready-to-use binaries:
 
-- **Linux** — `.deb` package (Ubuntu/Debian), a Flatpak from FlatPark (other distributions), or a standalone x86_64 binary
+- **Linux** — `.deb` package (Ubuntu/Debian), a Flatpak from FlatPark (other distributions), or a standalone binary; x86_64 and ARM64
 - **macOS** — Universal `.dmg` (Intel + Apple Silicon)
 - **Windows** — Portable `.zip` archive
 
@@ -39,7 +39,11 @@ Download `FerrisPad-v<version>-linux-amd64` from the releases page, make it exec
 
 ### Linux on ARM64
 
-There is no prebuilt ARM64 Linux build yet (Raspberry Pi, Armbian…): build from source as below. The Debian/Ubuntu build dependencies in the BUILD_GUIDE work on arm64 too ([#29](https://github.com/fedro86/ferrispad/issues/29)). On macOS, the Universal `.dmg` already runs natively on Apple Silicon.
+Since 0.9.8 every release has ARM64 Linux builds (Raspberry Pi, Armbian, ARM laptops): `FerrisPad-v<version>-ubuntu-arm64.deb` and the standalone `FerrisPad-v<version>-linux-arm64`. The in-app updater installs ARM64 updates on ARM64. The FlatPark Flatpak is x86_64 only for now. On macOS, the Universal `.dmg` runs natively on Apple Silicon.
+
+### Older Linux systems
+
+The Linux builds need glibc 2.39 or newer (Ubuntu 24.04, Debian 13, Fedora 40 and later). On Debian 12, bookworm-based Raspberry Pi OS and other older systems, build from source as below.
 
 ### Build from Source
 
