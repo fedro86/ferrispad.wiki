@@ -9,7 +9,7 @@ A: Yes. FerrisPad is open source under the MIT license. No paid tiers, no featur
 A: No. Zero telemetry, zero tracking, zero personal data. The only network request is an optional update check to GitHub once per 24 hours, which can be disabled in Settings.
 
 **Q: What platforms are supported?**
-A: Linux (x86_64), macOS (Intel + Apple Silicon), and Windows (x86_64).
+A: Prebuilt builds: Linux (x86_64), macOS (Intel + Apple Silicon), and Windows (x86_64). On ARM64 Linux, build from source (see [[Getting Started]]).
 
 **Q: Why FLTK instead of Electron/GTK/Qt?**
 A: FLTK is fast, lightweight, and compiles into the binary. No runtime dependencies, no framework overhead. FerrisPad opens instantly and uses minimal memory.

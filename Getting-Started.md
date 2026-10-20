@@ -25,6 +25,10 @@ FerrisPad
 
 Download `FerrisPad-v<version>-linux-amd64` from the releases page, make it executable (`chmod +x`) and run it. It needs the usual desktop libraries (X11 or Wayland, Pango, Cairo), which every desktop distribution ships.
 
+### Linux on ARM64
+
+There is no prebuilt ARM64 Linux build yet (Raspberry Pi, Armbian…): build from source as below. The Debian/Ubuntu build dependencies in the BUILD_GUIDE work on arm64 too ([#29](https://github.com/fedro86/ferrispad/issues/29)). On macOS, the Universal `.dmg` already runs natively on Apple Silicon.
+
 ### Build from Source
 
 Prerequisites: Rust (latest stable)
