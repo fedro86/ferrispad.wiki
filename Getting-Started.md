@@ -39,7 +39,7 @@ Download `FerrisPad-v<version>-linux-amd64` from the releases page, make it exec
 
 ### Linux on ARM64
 
-Since 0.9.8 every release has ARM64 Linux builds (Raspberry Pi, Armbian, ARM laptops): `FerrisPad-v<version>-ubuntu-arm64.deb` and the standalone `FerrisPad-v<version>-linux-arm64`. The in-app updater installs ARM64 updates on ARM64. The FlatPark Flatpak is x86_64 only for now. On macOS, the Universal `.dmg` runs natively on Apple Silicon.
+Since 0.9.8 every release has ARM64 Linux builds (Raspberry Pi, Armbian, ARM laptops): `FerrisPad-v<version>-ubuntu-arm64.deb` and the standalone `FerrisPad-v<version>-linux-arm64`. The in-app updater installs ARM64 updates on ARM64, and the FlatPark Flatpak is available for ARM64 too. On macOS, the Universal `.dmg` runs natively on Apple Silicon.
 
 ### Older Linux systems
 
