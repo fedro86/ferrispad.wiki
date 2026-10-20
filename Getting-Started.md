@@ -6,7 +6,7 @@
 
 Visit [www.ferrispad.com](https://www.ferrispad.com) to download ready-to-use binaries:
 
-- **Linux** — `.deb` package (Ubuntu/Debian) or a standalone x86_64 binary
+- **Linux** — `.deb` package (Ubuntu/Debian), a Flatpak from FlatPark (other distributions), or a standalone x86_64 binary
 - **macOS** — Universal `.dmg` (Intel + Apple Silicon)
 - **Windows** — Portable `.zip` archive
 
@@ -20,6 +20,18 @@ wget "https://github.com/fedro86/ferrispad/releases/download/$VER/FerrisPad-v$VE
 sudo apt install "./FerrisPad-v$VER-ubuntu-amd64.deb"
 FerrisPad
 ```
+
+### Flatpak (Fedora, Arch, openSUSE and other distributions)
+
+FerrisPad is on [FlatPark](https://flatpark.org/apps/com.ferrispad.FerrisPad/), a Flatpak remote. The package installs the official release binary and updates with `flatpak update`:
+
+```bash
+flatpak remote-add --if-not-exists flatpark https://dl.flatpark.org/flatpark.flatpakrepo
+flatpak install flatpark com.ferrispad.FerrisPad
+flatpak run com.ferrispad.FerrisPad
+```
+
+Inside the Flatpak, FerrisPad can open and save files in your home folder. For files elsewhere (`/etc`, mounted drives): `flatpak override --user --filesystem=host com.ferrispad.FerrisPad`.
 
 ### Standalone Binary (any Linux)
 
